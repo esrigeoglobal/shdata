@@ -35,7 +35,7 @@ function cudaInstall()
         sudo ldconfig
 
         touch rebootFlag
-        echo "Note:"
+        printf "%s\n" "Note:"
         echo "Update the below steps manually:"
         echo "$ sudo vim /etc/environment"
         echo "add :/usr/local/cuda/bin (including the ":") at the end of the"
